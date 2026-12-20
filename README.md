@@ -217,16 +217,6 @@ An interactive web application consuming an external REST API to display a dynam
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JDAP95&theme=react-dark&hide_border=true&area=true" alt="GitHub Contribution Graph" width="100%" />
-
-</div>
-
----
-
 ## 📝 Technical Blog
 
 I share practical knowledge, development experiences and technical guides about software engineering.
