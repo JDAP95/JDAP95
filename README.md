@@ -58,8 +58,6 @@ I work across the entire software development lifecycle, from architecture and d
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
@@ -223,7 +221,7 @@ An interactive web application consuming an external REST API to display a dynam
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JDAP95&theme=github-compact&hide_border=true)](https://github.com/JDAP95)
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JDAP95&theme=react-dark&hide_border=true&area=true" alt="GitHub Contribution Graph" width="100%" />
 
 </div>
 
